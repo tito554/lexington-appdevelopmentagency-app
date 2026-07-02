@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lexington.appdevelopmentagency.app/sitemap.xml
